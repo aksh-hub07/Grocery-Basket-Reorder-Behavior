@@ -1,0 +1,10 @@
+mysql-connector-python
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+reportlab
+pypdf
+jupyter
+ipykernel
