@@ -1,5 +1,15 @@
 # Grocery Basket & Reorder Behavior
 
+## Live Interactive Dashboard
+
+[Launch BasketIQ Dashboard](https://aksh-hub07.github.io/Grocery-Basket-Reorder-Behavior/)
+
+![Dashboard Preview](screenshots/overview.png)
+
+## Final Project Report
+
+[View Final Project Report (PDF)](Grocery_Final_Report.pdf)
+
 ## Project Overview
 
 A Database Management System (DBMS) project using Python and MySQL to analyse grocery purchasing patterns, customer behaviour, product reorder rates and sales trends.
