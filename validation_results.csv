@@ -1,0 +1,11 @@
+Test,Expected,Actual,Status
+Customers,100,100,PASS
+Categories,5,5,PASS
+Products,25,25,PASS
+Orders,500,500,PASS
+Order Items,2459,2459,PASS
+Invalid Quantity,0,0,PASS
+Duplicate Products,0,0,PASS
+Invalid Product Reference,0,0,PASS
+Invalid Order Reference,0,0,PASS
+Revenue Validation,326880,326880.00,PASS
